@@ -37,7 +37,7 @@ const AddCreator = () => {
   return (
     <div className="container">
       <nav>
-        <a href="/">← Back to All Creators</a>
+        <Link to="/">← Back to All Creators</Link>
       </nav>
       
       <main>

@@ -19,7 +19,11 @@ const ViewCreator = () => {
   }, [id]);
 
   if (!creator) {
-    return <div>Loading...</div>;
+    return (
+      <div className="container">
+        <div className="loading">Loading creator details...</div>
+      </div>
+    );
   }
 
   return (
